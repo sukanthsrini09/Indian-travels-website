@@ -1,0 +1,639 @@
+* {
+    box-sizing: border-box;
+}
+
+.pilg-head,
+.EOS,
+.EOS-2,
+.EOS-3,
+.EOS-4 {
+    width: 100%;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.pilg-head img,
+.EOS img,
+.EOS-2 img,
+.EOS-3 img {
+    display: block;
+}
+
+
+
+.pilg-head {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+}
+
+.pilg-head .pil-img {
+    width: 100%;
+    height: 100%;
+}
+
+.pilg-head .pil-img img {
+    width: 100%;
+    height: 100%;
+    /* object-fit: cover; */
+    object-position: center;
+    filter: brightness(65%);
+}
+
+.pilg-head .img-caption {
+    position: absolute;
+    top: 70%;
+    left: -2% !important;
+    font-family: Georgia, serif !important;
+    font-size: clamp(25px, 3.5vw, 45px) !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+}
+.pilg-ani{
+       animation: captionShow 0.8s ease both;
+}
+
+/* Animation effect */
+@keyframes captionShow {
+    from {
+        opacity: 0;
+        scale: 0.85;
+    }
+
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+.pilg-head .img-caption h2{
+    animation-name: imgcap;
+    animation-duration: 1.3s;
+    animation-iteration-count:1;
+}
+
+.pilg-head .img-caption .PI-pink {
+   font-family: "Racing Sans One", sans-serif;
+    font-weight: bold;
+    font-size: 55px;
+    color: #E15C76;
+}
+
+.pilg-head .img-caption .PI-white {
+   color: white;
+    font-family: 'Times New Roman', Times, serif;
+    transform: translateY(-5px);
+    font-size: 25px;
+    font-weight: bold;
+}
+@keyframes imgcap{
+    from{
+        opacity: 0;
+        transform: scale(0);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1)
+    }
+}
+
+
+/* =========================================
+   2. INTRODUCTION SECTION - EOS
+========================================= */
+
+.EOS {
+    padding: 100px 20px 60px;
+}
+
+.EOS .container-fluid {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.EOS .row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    row-gap: 30px;
+}
+
+.EOS .row .col-md-5 {
+    padding: 0 25px;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.EOS .col-md-5 h5 {
+    font-size: 23px;
+    line-height: 1.5;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.EOS .col-md-5 p {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 0;
+}
+
+.EOS .row .col-md-4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.EOS .row .col-md-4 img {
+    width: 100%;
+    max-width: 430px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =========================================
+   3. CHARDHAM SECTION - EOS-2
+========================================= */
+
+.EOS-2 {
+    padding: 40px 20px 30px;
+}
+
+/* Description above images */
+
+.EOS-2 .para {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 65px;
+}
+
+.EOS-2 .para p {
+    max-width: 1450px;
+    width: 100%;
+    margin: 0;
+    padding: 0 10px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Image container */
+
+.EOS-2 .container-fluid {
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* Four images in one row */
+
+.EOS-2 .row {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 24px;
+    margin: 0;
+}
+
+/* Equal-width image columns */
+
+.EOS-2 .row > .col-md-3 {
+    flex: 1 1 0;
+    width: 0;
+    max-width: 332px;
+    min-width: 0;
+    padding: 0;
+}
+
+/* Chardham images */
+
+.EOS-2 .row > .col-md-3 img {
+    display: block;
+    width: 100%;
+    height: 435px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Image hover */
+
+.EOS-2 .row > .col-md-3 img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* Check Itinerary button container */
+
+.EOS-2 .CI-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+/* Check Itinerary button */
+
+.EOS-2 .CI-btn button {
+    min-width: 175px;
+    height: 50px;
+    padding: 0 25px;
+    border: none;
+    border-radius: 5px;
+    background-color: #222833;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.EOS-2 .CI-btn button:hover {
+    background-color: #e65379;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   4. DWARKA AND SOMNATH SECTION - EOS-3
+========================================= */
+
+.EOS-3 {
+    padding: 30px 20px 50px;
+}
+
+.EOS-3 .container-fluid {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.EOS-3 .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 20px;
+    row-gap: 30px;
+    margin: 0;
+}
+
+/* Left text column */
+
+.EOS-3 .row > .col-md-5 {
+    flex: 0 0 calc(44% - 20px);
+    max-width: calc(44% - 20px);
+    padding: 0;
+    min-width: 0;
+}
+
+.EOS-3 .rw-1,
+.EOS-3 .rw-2,
+.EOS-3 .rw-3,
+.EOS-3 .rw-4 {
+    width: 100%;
+}
+
+.EOS-3 .rw-1 h6,
+.EOS-3 .rw-3 h6 {
+    margin-bottom: 5px;
+    font-size: 17px;
+    line-height: 1.5;
+    font-weight: bold;
+}
+
+.EOS-3 .rw-1 p,
+.EOS-3 .rw-2 p,
+.EOS-3 .rw-3 p,
+.EOS-3 .rw-4 p {
+    margin-bottom: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Middle image column */
+
+.EOS-3 .row > .col-md-3 {
+    flex: 0 0 calc(30% - 10px);
+    max-width: calc(30% - 10px);
+    min-width: 0;
+    padding: 0;
+}
+
+/* Right image column */
+
+.EOS-3 .row > .col-md-2 {
+    flex: 0 0 calc(22% - 10px);
+    max-width: calc(22% - 10px);
+    min-width: 0;
+    padding: 0;
+}
+
+/* Image wrappers */
+
+.EOS-3 .ri-1,
+.EOS-3 .ri-2,
+.EOS-3 .rj-1,
+.EOS-3 .rj-2 {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* All images */
+
+.EOS-3 .ri-1 img,
+.EOS-3 .ri-2 img,
+.EOS-3 .rj-1 img,
+.EOS-3 .rj-2 img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+/* Image sizes */
+
+.EOS-3 .ri-1 img,
+.EOS-3 .rj-2 img {
+    height: 180px;
+}
+
+.EOS-3 .ri-2 img,
+.EOS-3 .rj-1 img {
+    height: 330px;
+}
+
+/* Image hover */
+
+.EOS-3 .ri-1 img:hover,
+.EOS-3 .ri-2 img:hover,
+.EOS-3 .rj-1 img:hover,
+.EOS-3 .rj-2 img:hover {
+    transform: scale(1.02);
+}
+
+/* Second Check Itinerary button */
+
+.EOS-3 .CT-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.EOS-3 .CT-btn button {
+    min-width: 175px;
+    height: 50px;
+    padding: 0 25px;
+    border: none;
+    border-radius: 5px;
+    background-color: #222833;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.EOS-3 .CT-btn button:hover {
+    background-color: #e65379;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   5. CLOSING PARAGRAPH - EOS-4
+========================================= */
+
+.EOS-4 {
+    padding: 35px 25px 60px;
+}
+
+.EOS-4 .para {
+    display: flex;
+    justify-content: center;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.EOS-4 .para p {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   6. TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    /* Introduction */
+
+    .EOS {
+        padding: 60px 20px 40px;
+    }
+
+    .EOS .row .col-md-5,
+    .EOS .row .col-md-4 {
+        width: 100%;
+    }
+
+    .EOS .row .col-md-4 img {
+        max-width: 600px;
+    }
+
+    /* Chardham image grid */
+
+    .EOS-2 .row {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .EOS-2 .row > .col-md-3 {
+        flex: 0 0 calc(50% - 13px);
+        width: calc(50% - 13px);
+        max-width: 350px;
+    }
+
+    .EOS-2 .row > .col-md-3 img {
+        height: 350px;
+    }
+
+    /* Dwarka and Somnath */
+
+    .EOS-3 .row {
+        justify-content: center;
+        column-gap: 20px;
+    }
+
+    .EOS-3 .row > .col-md-5 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .EOS-3 .row > .col-md-3,
+    .EOS-3 .row > .col-md-2 {
+        flex: 0 0 calc(50% - 10px);
+        max-width: calc(50% - 10px);
+    }
+
+    .EOS-3 .ri-1 img,
+    .EOS-3 .ri-2 img,
+    .EOS-3 .rj-1 img,
+    .EOS-3 .rj-2 img {
+        height: 280px;
+    }
+}
+
+
+/* =========================================
+   7. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 575px) {
+
+    /* Hero banner */
+
+    .pilg-head {
+        height: 280px;
+    }
+
+    .pilg-head .img-caption {
+        left: 6%;
+        right: 6%;
+    }
+
+    .pilg-head .img-caption span:first-child {
+        font-size: 30px;
+    }
+
+    .pilg-head .img-caption span:last-child {
+        font-size: 32px;
+    }
+
+    /* Introduction */
+
+    .EOS {
+        padding: 40px 15px;
+    }
+
+    .EOS .row .col-md-5 {
+        padding: 0 10px;
+    }
+
+    .EOS .col-md-5 h5 {
+        font-size: 21px;
+    }
+
+    .EOS .col-md-5 p {
+        font-size: 16px;
+    }
+
+    .EOS .row .col-md-4 {
+        padding: 0 10px;
+    }
+
+    .EOS .row .col-md-4 img {
+        height: 230px;
+    }
+
+    /* Chardham section */
+
+    .EOS-2 {
+        padding: 30px 15px;
+    }
+
+    .EOS-2 .para {
+        margin-bottom: 35px;
+    }
+
+    .EOS-2 .para p {
+        font-size: 16px;
+    }
+
+    .EOS-2 .row {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .EOS-2 .row > .col-md-3 {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .EOS-2 .row > .col-md-3 img {
+        height: 350px;
+    }
+
+    .EOS-2 .CI-btn {
+        margin-top: 35px;
+    }
+
+    /* Dwarka and Somnath */
+
+    .EOS-3 {
+        padding: 25px 15px;
+    }
+
+    .EOS-3 .row {
+        justify-content: center;
+        row-gap: 20px;
+    }
+
+    .EOS-3 .row > .col-md-5,
+    .EOS-3 .row > .col-md-3,
+    .EOS-3 .row > .col-md-2 {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .EOS-3 .rw-1 p,
+    .EOS-3 .rw-2 p,
+    .EOS-3 .rw-3 p,
+    .EOS-3 .rw-4 p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .EOS-3 .ri-1 img,
+    .EOS-3 .ri-2 img,
+    .EOS-3 .rj-1 img,
+    .EOS-3 .rj-2 img {
+        height: 250px;
+    }
+
+    .EOS-3 .CT-btn {
+        margin-top: 10px;
+    }
+
+    /* Closing paragraph */
+
+    .EOS-4 {
+        padding: 25px 20px 40px;
+    }
+
+    .EOS-4 .para p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+}

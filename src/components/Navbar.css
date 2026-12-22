@@ -1,0 +1,89 @@
+
+.navbar {
+     position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #303030d2 !important;
+    padding: 12px 25px;
+}
+
+.navbar-brand {
+    margin-right: auto;
+}
+
+.navbar-brand img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+.navbar-collapse {
+    justify-content: flex-end;
+}
+
+.navbar-nav {
+    margin-left: auto;
+    margin-right: 0 !important;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar .nav-link {
+    color: white !important;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 12px !important;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+.navbar .dropdown-menu {
+    background-color: #303030;
+    border: 1px solid #505050;
+    border-radius: 6px;
+    padding: 8px 0;
+    margin-top: 0;
+}
+
+.navbar .dropdown-item {
+    color: white;
+    padding: 10px 18px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar .dropdown-item:hover {
+    background-color: #ffc107;
+    color: #303030;
+}
+
+/* Show dropdown when cursor is over Luxurious of India */
+@media (min-width: 992px) {
+    .navbar .nav-item.dropdown:hover > .dropdown-menu {
+        display: block;
+    }
+}
+
+.navbar .navbar-toggler {
+    border-color: #777;
+}
+
+.navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+@media (max-width: 991.98px) {
+    .navbar-nav {
+        align-items: flex-start;
+        gap: 0;
+        padding-top: 10px;
+    }
+
+    .navbar .dropdown-menu {
+        margin-left: 12px;
+    }
+}

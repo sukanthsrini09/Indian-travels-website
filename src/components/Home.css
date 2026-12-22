@@ -1,0 +1,863 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+/* ==================================
+   MAIN TOUR SECTION
+================================== */
+
+.tour-Cards {
+    width: 100%;
+    padding: 35px 7.1% 70px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+/* ==================================
+   HEADING
+================================== */
+
+.tour-Cards h2 {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 500;
+    color: #111111;
+    margin: 50px 0 42px;
+    line-height: 1.3;
+}
+
+.tour-Cards .PT {
+    color: #e65379;
+    font-family: "Great Vibes", cursive;
+    font-style: normal;
+    font-weight: 700;
+}
+
+
+/* ==================================
+   CAROUSEL SLIDE
+================================== */
+
+.tour-slide {
+    padding: 0 2px;
+    box-sizing: border-box;
+}
+
+
+/* ==================================
+   TOUR CARD
+================================== */
+
+.tour-card {
+    position: relative;
+    width: 250px;
+    height: 330px !important;
+    border-radius: 19px;
+    overflow: hidden;
+    background-color: #eeeeee;
+    cursor: pointer;
+}
+
+
+/* ==================================
+   IMAGE
+================================== */
+
+.tour-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.tour-card:hover img {
+    transform: scale(1.06);
+}
+
+
+/* ==================================
+   DARK GRADIENT
+================================== */
+
+.tour-card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 45%;
+
+    pointer-events: none;
+}
+
+
+/* ==================================
+   TEXT OVERLAY
+================================== */
+
+.tour-overlay {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 2;
+    width: 100%;
+    padding: 20px 10px 27px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+/* DESTINATION TITLE */
+
+.tour-overlay h3 {
+    color: #ffffff !important;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 3px;
+    padding: 0;
+    overflow-wrap: break-word;
+}
+
+
+/* DESTINATION SUBTITLE */
+
+.tour-overlay p {
+    color: #ffffff !important;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+    overflow-wrap: break-word;
+}
+
+
+/* ==================================
+   CAROUSEL DOTS
+================================== */
+
+.tour-Cards .slick-dots {
+    position: absolute;
+    bottom: -40px;
+    width: 100%;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.tour-Cards .slick-dots li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 18px;
+    height: 18px;
+    margin: 0 3px;
+    padding: 0;
+}
+
+.tour-Cards .slick-dots li button {
+    position: relative;
+    display: block;
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.tour-Cards .slick-dots li button:before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 10px;
+    height: 10px;
+    background-color: #ffd21f;
+    border-radius: 50%;
+    opacity: 1;
+}
+
+.tour-Cards .slick-dots li.slick-active button:before {
+    background-color: #e65379;
+    opacity: 1;
+}
+
+
+/* ==================================
+   HIDE CAROUSEL ARROWS
+================================== */
+
+.tour-Cards .slick-prev,
+.tour-Cards .slick-next {
+    display: none !important;
+}
+
+
+/* ==================================
+   FEATURED PROGRAM SECTION
+================================== */
+
+.OFP {
+    margin-top: 100px;
+    width: 100%;
+}
+
+.OFP-head {
+    margin-bottom: 50px;
+}
+
+.OFP-head h2 {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 500;
+    color: #111111;
+}
+
+.OFP-head .PT {
+    color: #e65379;
+    font-family: "Great Vibes", cursive;
+    font-weight: 700;
+}
+
+.OFP-carousel {
+    display: block;
+    width: 80%;
+    height: 320px;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+
+/* ==================================
+   DESKTOP
+================================== */
+
+@media (min-width: 1200px) {
+    .tour-Cards {
+        padding-left: 7.1%;
+        padding-right: 7.1%;
+    }
+
+    .tour-card {
+        height: 330px !important;
+    }
+}
+
+
+/* ==================================
+   LAPTOP
+================================== */
+
+@media (max-width: 1199px) {
+    .tour-Cards {
+        padding: 35px 4% 70px;
+    }
+
+    .tour-card {
+        height: 330px !important;
+    }
+
+    .tour-overlay h3 {
+        font-size: 19px;
+    }
+
+    .tour-overlay p {
+        font-size: 18px;
+    }
+
+    .OFP-carousel {
+        width: 90%;
+    }
+}
+
+
+/* ==================================
+   TABLET
+================================== */
+
+@media (max-width: 991px) {
+    .tour-Cards {
+        padding: 35px 4% 65px;
+    }
+
+    .tour-Cards h2 {
+        font-size: 30px;
+        margin-bottom: 35px;
+    }
+
+    .tour-card {
+        height: 330px !important;
+    }
+
+    .tour-overlay {
+        padding: 16px 8px 22px;
+    }
+
+    .tour-overlay h3 {
+        font-size: 19px;
+    }
+
+    .tour-overlay p {
+        font-size: 17px;
+    }
+
+    .OFP {
+        margin-top: 70px;
+    }
+
+    .OFP-head h2 {
+        font-size: 30px;
+    }
+
+    .OFP-carousel {
+        width: 92%;
+        height: 280px;
+    }
+}
+
+
+/* ==================================
+   MOBILE
+================================== */
+
+@media (max-width: 767px) {
+    .tour-Cards {
+        padding: 30px 5% 65px;
+    }
+
+    .tour-Cards h2 {
+        font-size: 26px;
+        margin: 30px 0 28px;
+    }
+
+    .tour-slide {
+        padding: 0 4px;
+    }
+
+    .tour-card {
+        height: 330px !important;
+    }
+
+    .tour-overlay {
+        padding: 16px 8px 22px;
+    }
+
+    .tour-overlay h3 {
+        font-size: 20px;
+    }
+
+    .tour-overlay p {
+        font-size: 18px;
+    }
+
+    .OFP {
+        margin-top: 55px;
+    }
+
+    .OFP-head {
+        margin-bottom: 30px;
+    }
+
+    .OFP-head h2 {
+        font-size: 26px;
+        padding: 0 12px;
+    }
+
+    .OFP-carousel {
+        width: 92%;
+        height: 240px;
+        border-radius: 15px;
+    }
+}
+
+
+/* ==================================
+   SMALL MOBILE
+================================== */
+
+@media (max-width: 480px) {
+    .tour-Cards {
+        padding: 25px 6% 60px;
+    }
+
+    .tour-Cards h2 {
+        font-size: 23px;
+        margin-bottom: 25px;
+    }
+
+    .tour-card {
+        height: 330px !important;
+    }
+
+    .tour-overlay h3 {
+        font-size: 20px;
+    }
+
+    .tour-overlay p {
+        font-size: 17px;
+    }
+
+    .OFP-head h2 {
+        font-size: 23px;
+    }
+
+    .OFP-carousel {
+        height: 200px;
+    }
+}
+
+
+
+/* Main Section */
+.LHC {
+    width: 100%;
+    padding: 75px 0 75px;
+    background-color: #fff9f0;
+    text-align: center;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Heading */
+.LHC h1 {
+    font-family: Arial, sans-serif;
+    font-size: 48px;
+    font-weight: 100 !important;
+    color: #858585;
+    margin: 0 0 25px;
+}
+
+/* Happy Customer text */
+.LHC h1::first-letter {
+    color: #858585;
+}
+
+/* Subtitle */
+.LHC > p {
+    font-size: 17px;
+    color: #929292;
+    margin: 0 0 45px;
+    font-weight: 400;
+}
+
+/* Each Slider Item */
+.LHC .slick-slide {
+    box-sizing: border-box;
+    padding: 0 9px;
+}
+
+.LHC .slick-slide > div {
+    height: 100%;
+}
+
+/* Testimonial Card */
+.LHC .card {
+    position: relative;
+    height: 205px;
+    width: 350px !important;
+    box-sizing: border-box;
+    padding: 35px 25px 25px;
+    background-color: #ffffff;
+    border: 1px solid #d0d0d0;
+    border-radius: 19px;
+    box-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.20),
+        inset 0 -2px 2px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+/* Quotation Marks */
+.LHC .card::before {
+    content: "❞";
+    position: absolute;
+    top: 5px;
+    left: 12px;
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1;
+    color: #e5e5e5;
+    font-weight: 400;
+}
+
+/* Review Text */
+.LHC .card p {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    font-size: 15px;
+    line-height: 1.55;
+    font-weight: 400;
+    color: #858585;
+    margin: 0 0 20px;
+    padding-top: 0;
+}
+
+/* Customer Name */
+.LHC .card h6 {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #e95273;
+    margin: 0 0 15px;
+    line-height: 1.3;
+}
+
+/* Remove Default Slider Arrows */
+.LHC .slick-prev,
+.LHC .slick-next {
+    display: none !important;
+}
+.LHC h1 span {
+    color: #e95273;
+    font-weight: 700;
+}
+
+/* Responsive: Tablets */
+@media (max-width: 992px) {
+    .LHC {
+        padding: 25px 15px 65px;
+    }
+
+    .LHC h1 {
+        font-size: 44px;
+    }
+
+    .LHC > p {
+        font-size: 15px;
+        margin-bottom: 35px;
+    }
+
+    .LHC .card {
+        height: 265px;
+        padding: 35px 18px 25px;
+    }
+
+    .LHC .card p {
+        font-size: 16px;
+    }
+
+    .LHC .card h6 {
+        font-size: 19px;
+    }
+}
+
+/* Responsive: Mobile */
+@media (max-width: 768px) {
+    .LHC h1 {
+        font-size: 34px;
+    }
+
+    .LHC > p {
+        font-size: 14px;
+        line-height: 1.6;
+        padding: 0 10px;
+    }
+
+    .LHC .slick-slide {
+        padding: 0 12px;
+    }
+
+    .LHC .card {
+        height: 250px;
+        padding: 35px 20px 25px;
+    }
+
+    .LHC .card p {
+        font-size: 16px;
+    }
+
+    .LHC .card h6 {
+        font-size: 18px;
+    }
+}
+
+/* Responsive: Small Mobile */
+@media (max-width: 480px) {
+    .LHC {
+        padding: 25px 10px 55px;
+    }
+
+    .LHC h1 {
+        font-size: 28px;
+        line-height: 1.3;
+        margin-bottom: 18px;
+    }
+
+    .LHC > p {
+        font-size: 13px;
+        margin-bottom: 30px;
+    }
+
+    .LHC .card {
+        height: 240px;
+        padding: 35px 18px 22px;
+        border-radius: 15px;
+    }
+
+    .LHC .card p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .LHC .card h6 {
+        font-size: 17px;
+    }
+}
+
+
+
+/* ============================
+   OUR LATEST TRAVEL STORIES
+============================ */
+
+.OLTS {
+    width: 100%;
+    padding: 0 0 100px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Section Heading */
+.OLTS > h1 {
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 45px;
+    font-weight: 700;
+    color: #e65373;
+    margin: 100px 0 65px;
+}
+
+/* Cards Container */
+.OLTS-card {
+    width: 75%;
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+
+    align-items: start;
+}
+
+/* Individual Card */
+.OLTS-one {
+    position: relative;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* Image Link */
+.OLTS-one > a:first-child {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Images */
+.OLTS-one img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Image Hover */
+.OLTS-one img:hover {
+    transform:rotateZ(2.0deg) scaleY(1.1);
+}
+
+/* Date and Comment Details */
+.OLTS-one > p {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #555555;
+
+    margin: 18px 0 8px;
+    line-height: 1.5;
+}
+
+/* Bootstrap Icons */
+.OLTS-one > p i {
+    font-size: 15px;
+    color: #444444;
+}
+
+/* Article Title Link */
+.OLTS-one > a:nth-of-type(2) {
+    color: #111111;
+        text-decoration: none;
+}
+
+/* Article Title */
+.OLTS-one h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #111111;
+    margin: 0 0 24px;
+    transition: color 0.3s ease;
+}
+
+/* Title Hover */
+.OLTS-one > a:nth-of-type(2):hover h2 {
+    color: #ff3f4f;
+}
+
+/* Horizontal Divider */
+.OLTS-one hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #d4d4d4;
+    margin: 0;
+    opacity: 1;
+}
+
+/* Blogs Label */
+.OLTS-one > a:last-child {
+    position: absolute;
+    top: 22px;
+    right: 10px;
+
+    display: inline-block;
+    padding: 7px 15px;
+
+    background-color: #ffffff;
+    color: #111111;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+
+    z-index: 2;
+    transition: background-color 0.3s ease;
+}
+
+/* Blogs Hover */
+.OLTS-one > a:last-child:hover {
+    background-color: #e65373;
+    color: #ffffff;
+}
+
+
+/* ============================
+   TABLET RESPONSIVE
+============================ */
+
+@media (max-width: 1024px) {
+    .OLTS-card {
+        width: 90%;
+        gap: 24px;
+    }
+
+    .OLTS > h1 {
+        font-size: 40px;
+        margin-bottom: 50px;
+    }
+
+    .OLTS-one img {
+        height: 200px;
+    }
+
+    .OLTS-one h2 {
+        font-size: 20px;
+    }
+}
+
+
+/* ============================
+   SMALL TABLETS
+============================ */
+
+@media (max-width: 768px) {
+    .OLTS {
+        padding-bottom: 70px;
+    }
+
+    .OLTS-card {
+        width: 90%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 20px;
+    }
+
+    .OLTS > h1 {
+        font-size: 34px;
+        margin-bottom: 40px;
+    }
+
+    .OLTS-one img {
+        height: 190px;
+    }
+
+    .OLTS-one h2 {
+        font-size: 19px;
+    }
+}
+
+
+/* ============================
+   MOBILE RESPONSIVE
+============================ */
+
+@media (max-width: 480px) {
+    .OLTS {
+        padding-bottom: 50px;
+    }
+
+    .OLTS > h1 {
+        font-size: 28px;
+        line-height: 1.3;
+        margin: 0 15px 30px;
+    }
+
+    .OLTS-card {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .OLTS-one img {
+        height: auto;
+        aspect-ratio: 1024 / 591;
+        object-fit: cover;
+    }
+
+    .OLTS-one > p {
+        font-size: 14px;
+        gap: 6px;
+        margin-top: 14px;
+    }
+
+    .OLTS-one h2 {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .OLTS-one > a:last-child {
+        top: 12px;
+        right: 8px;
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+}

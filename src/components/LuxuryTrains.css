@@ -1,0 +1,377 @@
+
+/* =========================
+   LUXURY TRAINS BANNER
+========================= */
+
+.img-heading {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.img-heading > img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.caption-img {
+    left: 56% !important;
+    top: 80% !important;
+    transform: translateY(-50%);
+    text-align: left !important;
+    font-family: Georgia, serif !important;
+    font-size: clamp(25px, 3.5vw, 45px) !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+}
+.caption-img span {
+    display: inline-block !important;
+    animation: packageTextIn 1s ease both !important;
+}
+
+.caption-img .white-text {
+    animation-delay: 0.35s !important;
+}
+.img-heading::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.caption-img {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    width: 90%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 55px);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.pink-text {
+    color: #e85b83;
+}
+
+.white-text {
+    color: #ffffff;
+}
+
+/* =========================
+   INTRODUCTION SECTION
+========================= */
+
+.container.py-5 {
+    max-width: 1200px;
+    padding-top: 25px !important;
+    padding-bottom: 45px !important;
+}
+
+.card-body {
+    padding: 20px 25px 20px 0;
+}
+
+.card-title {
+    color:  #d94c78;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.card-body h6 {
+    color: #0b0b0b !important;
+    font-size: 20px !important;
+    text-align: end;
+    font-weight: 800 !important;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card-text {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 18px;
+}
+
+.card-body .btn-primary {
+    background-color: #d94c78;
+    border: 1px solid #d94c78;
+    padding: 11px 28px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.card-body .btn-primary:hover {
+    background-color: #b9345e;
+    border-color: #b9345e;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   INTRODUCTION IMAGES
+========================= */
+
+.container.py-5 .col-md-6 > .row img {
+    width: 100%;
+    height: 380px !important;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+    transition: transform 0.35s ease;
+}
+.container.py-5 .col-md-6 > .row img {
+    border-radius: 10px !important;
+}
+
+.container.py-5 .col-md-6 > .row .col-6 {
+    overflow: hidden;
+}
+
+.container.py-5 .col-md-6 > .row img:hover {
+    transform: scale(1.04);
+}
+
+.container.py-5 .col-md-6 > .row p {
+    color: #555555;
+    font-size: 1px;
+    line-height: 1.7;
+    margin-top: 12px;
+    text-align: center;
+}
+
+/* =========================
+   THREE TRAIN IMAGES
+========================= */
+
+.imgs-cards {
+    margin-top: 35px;
+}
+
+.imgs-cards .row {
+    --bs-gutter-x: 20px;
+    --bs-gutter-y: 20px;
+}
+
+.imgs-cards .col {
+    overflow: hidden;
+}
+
+.imgs-cards img {
+    width: 100%;
+    height: 470px;
+    /* object-fit: cover; */
+    display: block;
+    border-radius: 15px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.imgs-cards img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   TRAIN COMPARISON TABLE
+========================= */
+
+.train-comparison {
+    max-width: 1320px;
+    margin: 20px auto 0;
+    padding: 20px 15px 50px;
+}
+
+.train-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 13px;
+    color: #444444;
+    background-color: #ffffff;
+}
+
+.train-table th,
+.train-table td {
+    border: 1px solid #dddddd;
+    padding: 14px 10px;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.train-table thead th {
+    background-color: #f6e7ec;
+    color: #333333;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.train-table thead th:first-child,
+.train-table tbody th {
+    width: 12%;
+}
+
+.train-table tbody th {
+    background-color: #f9f1f4;
+    color: #b8325d;
+    font-weight: 700;
+}
+
+.train-table tbody tr:nth-child(even) td {
+    background-color: #fcfcfc;
+}
+
+.train-table tbody tr:hover td {
+    background-color: #fff4f7;
+}
+
+.comparison-note {
+    margin-top: 20px;
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================
+   TABLE SCROLL ON SMALL SCREENS
+========================= */
+
+@media (max-width: 991px) {
+    .img-heading {
+        height: 320px;
+    }
+
+    .card-body {
+        padding: 10px 0 25px;
+    }
+
+    .card-title {
+        font-size: 26px;
+    }
+
+    .container.py-5 .col-md-6 > .row img {
+        height: 190px;
+    }
+
+    .imgs-cards img {
+        height: 210px;
+    }
+
+    .train-comparison {
+        overflow-x: auto;
+    }
+
+    .train-table {
+        min-width: 1000px;
+    }
+}
+
+@media (max-width: 767px) {
+    .img-heading {
+        height: 250px;
+        margin-bottom: 20px;
+    }
+
+    .caption-img {
+        font-size: 32px;
+    }
+
+    .container.py-5 {
+        padding-top: 15px !important;
+        padding-bottom: 25px !important;
+    }
+
+    .card-title {
+        font-size: 24px;
+    }
+
+    .card-text {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .container.py-5 .col-md-6 > .row img {
+        height: 170px;
+    }
+
+    .imgs-cards .col {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .imgs-cards img {
+        height: 230px;
+    }
+
+    .train-comparison {
+        padding: 10px 12px 35px;
+    }
+
+    .comparison-note {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .img-heading {
+        height: 210px;
+    }
+
+    .caption-img {
+        font-size: 27px;
+    }
+
+    .card-title {
+        font-size: 22px;
+    }
+
+    .container.py-5 .col-md-6 > .row img {
+        height: 140px;
+    }
+}
+
+.train-table {
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    border: 1px solid #E15C76 !important;
+    border-radius: 5px !important;
+    overflow: hidden !important;
+}
+
+/* Table body borders */
+.train-table th,
+.train-table td {
+    border: 1px solid #E15C76 !important;
+    padding: 12px !important;
+}
+
+/* Table heading text */
+.train-table thead th {
+    color: #FFC113 !important;
+}
+
+/* Top-left and top-right corner radius */
+.train-table thead th:first-child {
+    border-top-left-radius: 5px !important;
+}
+
+.train-table thead th:last-child {
+    border-top-right-radius: 5px !important;
+}

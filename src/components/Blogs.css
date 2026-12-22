@@ -1,0 +1,268 @@
+.Blog-head {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+}
+
+.Blog-head img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+.Blog-caption span {
+    font-family: Georgia, serif !important;
+    font-size: clamp(25px, 3.5vw, 45px) !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    display: inline-block !important;
+    animation: packageTextIn 1s ease both !important;
+}
+
+.Blog-caption .span2 {
+    animation-delay: 0.35s !important;
+    color: beige;
+}
+
+@keyframes packageTextIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.Blog-caption {
+    position: absolute;
+    top: 74%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.Blog-caption h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 42px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.Blog-caption span {
+    color: #e84e77;
+    font-family: "Great Vibes", cursive;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 60px;
+}
+
+
+/* ===== BLOG SECTION ===== */
+
+.blog-cards {
+    margin-top: 100px;
+    margin-bottom: 60px;
+}
+
+.blog-cards .container {
+    max-width: 1200px;
+}
+
+.blog-cards .row {
+    row-gap: 45px;
+}
+
+
+/* ===== BLOG CARD ===== */
+
+.blog-cards .col {
+    min-width: 0;
+    margin-bottom: 10px;
+}
+
+.blog-cards .col img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.blog-cards .col img:hover {
+    filter: brightness(80%);
+    transform: scale(1.03);
+}
+
+
+/* ===== BLOG TITLE ===== */
+
+.blog-cards .col h4 {
+    margin-top: 15px;
+    margin-bottom: 12px;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+
+/* ===== BLOG DATE ===== */
+
+.blog-cards .col span {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-family: sans-serif;
+    color: rgb(150, 150, 150);
+    font-size: 14px;
+}
+
+
+/* ===== BLOG DESCRIPTION ===== */
+
+.blog-cards .col p {
+    font-family: sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+
+/* ===== READ MORE LINK ===== */
+
+.blog-cards .col p .link {
+    display: inline-block;
+    margin-top: 8px;
+    /* color: #e65379; */
+    font-size: 14px;
+    /* font-weight: 600; */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.blog-cards .container-btn {
+    display: flex;
+    justify-content: center;
+}
+
+.blog-cards .load-more-btn {
+    padding: 8px 30px;
+    border: none;
+    background-color: #605BE5;
+    color: white;
+    font-family: sans-serif;
+    font-size: 15px;
+    font-weight: lighter;
+    border-radius: 3px;
+}
+
+/* .blog-cards .col p .link:hover {
+    color: #b52f55;
+    text-decoration: underline;
+} */
+
+
+/* ===== TABLET ===== */
+
+@media (max-width: 991px) {
+
+    .Blog-head {
+        height: 320px;
+    }
+
+    .Blog-caption {
+        left: 7%;
+    }
+
+    .Blog-caption h2 {
+        font-size: 35px;
+    }
+
+    .Blog-caption span {
+        font-size: 50px;
+    }
+
+    .blog-cards {
+        margin-top: 70px;
+    }
+
+    .blog-cards .col img {
+        height: 200px;
+    }
+
+    .blog-cards .col h4 {
+        font-size: 19px;
+    }
+
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 767px) {
+
+    .Blog-head {
+        height: 250px;
+    }
+
+    .Blog-caption {
+        left: 6%;
+        right: 5%;
+    }
+
+    .Blog-caption h2 {
+        font-size: 28px;
+    }
+
+    .Blog-caption span {
+        font-size: 40px;
+    }
+
+    .blog-cards {
+        margin-top: 45px;
+    }
+
+    .blog-cards .row {
+        row-gap: 30px;
+    }
+
+    .blog-cards .col img {
+        height: 230px;
+    }
+
+    .blog-cards .col h4 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* ===== SMALL MOBILE ===== */
+
+@media (max-width: 480px) {
+
+    .Blog-head {
+        height: 210px;
+    }
+
+    .Blog-caption h2 {
+        font-size: 23px;
+    }
+
+    .Blog-caption span {
+        font-size: 33px;
+    }
+
+    .blog-cards {
+        margin-top: 35px;
+    }
+
+    .blog-cards .col img {
+        height: 200px;
+    }
+
+}

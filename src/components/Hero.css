@@ -1,0 +1,190 @@
+
+
+/* Main carousel */
+#carouselExampleDark {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Image size */
+#carouselExampleDark .carousel-item {
+    height: 780px;
+    position: relative;
+}
+
+#carouselExampleDark .carousel-item img {
+    width: 100%;
+    height: 780px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Dark overlay over each image */
+#carouselExampleDark .carousel-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.48);
+    z-index: 1;
+}
+
+/* Text and buttons */
+#carouselExampleDark .carousel-caption {
+    position: absolute;
+    top: 0;
+    left: 10%;
+    right: 10%;
+    bottom: 0;
+    z-index: 2;
+
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* Small heading at the top */
+#carouselExampleDark .carousel-caption h1 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 75px;
+    color: #ffffff;
+}
+
+/* Main title lines */
+#carouselExampleDark .carousel-caption p {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    font-weight: bold;
+    line-height: 1.15;
+    margin: 0 0 65px;
+    color: #ffffff;
+}
+
+/* Buttons */
+#carouselExampleDark .carousel-caption .btn {
+    width: 220px;
+    height: 59px;
+    margin: 0 10px;
+    background-color: #e6537500;
+    border: 1px solid #FFC100;
+    border-radius: 3px;
+
+    color: #ffffff;
+    font-size: 18px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover */
+#carouselExampleDark .carousel-caption .btn:hover {
+    background-color: #e65375fb;
+    border-color: #e65375fb;
+    color: #ffffff;
+}
+
+/* Place the two buttons side by side */
+#carouselExampleDark .carousel-caption .btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* Previous and Next arrows */
+#carouselExampleDark .carousel-control-prev,
+#carouselExampleDark .carousel-control-next {
+    z-index: 3;
+    width: 5%;
+}
+
+#carouselExampleDark .carousel-control-prev-icon,
+#carouselExampleDark .carousel-control-next-icon {
+    filter: brightness(0) invert(1);
+    width: 32px;
+    height: 32px;
+}
+
+/* Slide indicators */
+#carouselExampleDark .carousel-indicators {
+    z-index: 4;
+}
+
+#carouselExampleDark .carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 0;
+    margin: 0 4px;
+}
+
+#carouselExampleDark .carousel-indicators .active {
+    background-color: #e65375;
+}
+
+/* Tablet screens */
+@media (max-width: 991px) {
+    #carouselExampleDark .carousel-item {
+        height: 600px;
+    }
+
+    #carouselExampleDark .carousel-caption h1 {
+        font-size: 20px;
+        margin-bottom: 45px;
+    }
+
+    #carouselExampleDark .carousel-caption p {
+        font-size: 52px;
+        margin-bottom: 40px;
+    }
+
+    #carouselExampleDark .carousel-caption .btn {
+        width: 170px;
+        height: 50px;
+        font-size: 16px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 767px) {
+    #carouselExampleDark .carousel-item {
+        height: 480px;
+    }
+
+    #carouselExampleDark .carousel-caption {
+        left: 8%;
+        right: 8%;
+    }
+
+    #carouselExampleDark .carousel-caption h1 {
+        font-size: 16px;
+        margin-bottom: 35px;
+    }
+
+    #carouselExampleDark .carousel-caption p {
+        font-size: 34px;
+        line-height: 1.2;
+        margin-bottom: 25px;
+    }
+
+    #carouselExampleDark .carousel-caption .btn {
+        width: 125px;
+        height: 44px;
+        margin: 4px;
+        font-size: 14px;
+    }
+
+    #carouselExampleDark .carousel-control-prev,
+    #carouselExampleDark .carousel-control-next {
+        width: 8%;
+    }
+}

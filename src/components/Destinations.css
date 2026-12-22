@@ -1,0 +1,276 @@
+/* ===== DESTINATION HERO BANNER ===== */
+
+.Destin-head {
+    width: 100%;
+    height: 430px;
+    position: relative;
+    overflow: hidden;
+}
+
+.Desti-image {
+    width: 100%;
+    /* height: 90%;
+    object-fit: cover; */
+    display: block;
+    animation: bannerZoom 10s ease-in-out infinite alternate;
+}
+.img-caption span {
+    font-family: Georgia, serif !important;
+    font-size: clamp(25px, 3.5vw, 45px) !important;
+    font-weight: 600 !important;
+    line-height: 1.25 !important;
+    opacity: 1 !important;
+    animation: packageTextIn 1s ease both !important;
+
+}
+.img-caption {
+    left: 20px !important;
+    top: 280px !important;
+}
+.img-caption .TD-pink {
+    animation-delay: 0.35s !important;
+}
+
+.img-caption .of-white {
+    
+    animation-delay: 0.7s !important;
+}
+
+@keyframes packageTextIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Dark overlay */
+.Destin-head::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.12)
+    );
+}
+
+/* Heading position + Fade-in Slide-up Animation */
+
+.img-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 90%;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 58px);
+    font-weight: bold;
+    line-height: 1.4;
+    text-align: center;
+
+    opacity: 0;
+    animation: packageTextIn 1s ease forwards;
+}
+
+@keyframes packageTextIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, calc(-50% + 25px));
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+/* Best */
+.best {
+    display: block;
+    color: white;
+    font-size: 60px;
+    opacity: 1;
+    animation: none;
+}
+
+/* Tour Destination */
+.TD-pink {
+    display: inline-block;
+    color: #ff3f78;
+    margin-right: 12px;
+    opacity: 1;
+    animation: none;
+}
+
+/* Decorative line */
+.line {
+    display: inline-block;
+    width: 55px;
+    height: 4px;
+    background-color: #ff3f78;
+    vertical-align: middle;
+    border-radius: 5px;
+    transform: none;
+    animation: none;
+}
+
+/* of India */
+.of-white {
+    display: inline-block;
+    color: white;
+    font-size: 60px;
+    opacity: 1;
+    animation: none;
+}
+
+/* ===== REQUIRED TEXT ANIMATION ===== */
+
+@keyframes packageTextIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, calc(-50% + 25px));
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* ===== BANNER IMAGE ZOOM ===== */
+
+@keyframes bannerZoom {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.07);
+    }
+}
+
+/* ===== DESTINATION CARDS ===== */
+
+.img-cards {
+    padding: 55px 0;
+}
+
+.img-cards .row {
+    margin-bottom: 35px;
+}
+
+.img-cards .col {
+    min-width: 0;
+}
+
+.img-cards .col > a {
+    color: #222;
+    text-decoration: none;
+}
+
+/* Border radius for destination card images only */
+.img-cards .card-img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.img-cards .col > a:hover .card-img {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.img-cards h1 {
+    font-size: 23px;
+    margin-top: 14px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.img-cards p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+    .Destin-head {
+        height: 320px;
+    }
+
+    .img-caption {
+        width: 90%;
+        font-size: clamp(28px, 6vw, 42px);
+    }
+
+    .line {
+        width: 35px;
+    }
+
+    .img-cards {
+        padding: 30px 0;
+    }
+
+    .img-cards .card-img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 576px) {
+    .Destin-head {
+        height: 260px;
+    }
+
+    .img-caption {
+        font-size: 29px;
+    }
+
+    .best,
+    .of-white {
+        font-size: 32px;
+    }
+
+    .TD-pink {
+        margin-right: 5px;
+    }
+
+    .line {
+        width: 25px;
+        height: 3px;
+    }
+
+    .img-cards .row {
+        row-gap: 25px;
+        margin-bottom: 25px;
+    }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .Desti-image,
+    .img-caption {
+        animation: none;
+        opacity: 1;
+    }
+
+    .img-caption {
+        transform: translate(-50%, -50%);
+    }
+
+    .img-cards .card-img {
+        transition: none;
+    }
+}

@@ -1,0 +1,168 @@
+
+
+.travel-footer {
+    background-color: #222833;
+    color: #ffffff;
+    padding: 100px 0 30px;
+    margin-top: 30px;
+    font-family: Arial, sans-serif;
+}
+
+.travel-footer .row {
+    align-items: start;
+}
+
+.footer-logo {
+    width: 200px;
+    max-width: 80%;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 22px;
+}
+
+.footer-description {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 55px;
+    text-align: justify;
+}
+
+.travel-footer h5 {
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin:  20px;
+}
+
+.footer-links li {
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ff477e;
+}
+
+/* Book Now button */
+.travel-footer button {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 17px 40px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.travel-footer button:hover {
+    background: #ffffff;
+    color: #222833;
+}
+
+/* Contact details */
+.travel-footer .col-lg-4:nth-child(3) p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+/* WhatsApp heading */
+.travel-footer .col-lg-4:nth-child(3) h5:nth-of-type(2) {
+    margin-top: 35px;
+    margin-bottom: 40px;
+}
+
+/* Bottom copyright section */
+.footer-bottom {
+    border-top: 1px solid #ffffff;
+    margin-top: 0;
+    padding-top: 55px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #ffffff;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .travel-footer {
+        padding: 60px 0 25px;
+    }
+
+    .footer-logo {
+        width: 260px;
+    }
+
+    .footer-description {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .travel-footer h5 {
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    .footer-links a,
+    .travel-footer .col-lg-4:nth-child(3) p {
+        font-size: 16px;
+    }
+
+    .footer-bottom {
+        margin-top: 35px;
+        padding-top: 25px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .travel-footer {
+        padding: 40px 0 20px;
+    }
+
+    .travel-footer .row {
+        row-gap: 35px;
+    }
+
+    .footer-logo {
+        width: 240px;
+    }
+
+    .footer-description {
+        text-align: left;
+        margin-bottom: 25px;
+    }
+
+    .travel-footer h5 {
+        margin-bottom: 20px;
+    }
+
+    .travel-footer .col-lg-4:nth-child(3) h5:nth-of-type(2) {
+        margin-top: 25px;
+        margin-bottom: 20px;
+    }
+
+    .footer-bottom {
+        margin-top: 35px;
+        padding-top: 25px;
+    }
+}
